@@ -1,0 +1,617 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    padding: 10px 0;
+
+    .container {
+        width: 95%;
+        margin: 0 auto;
+
+        .top {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            padding: 15px 5px 15px 0;
+
+            .left {
+                width: 17%;
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+
+                span {
+                    font-size: 15px;
+                    color: white;
+                }
+            }
+
+            .right {
+                width: 50%;
+
+                nav {
+                    width: 100%;
+
+                    ul {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        list-style: none;
+
+                        li {
+                            a {
+                                text-decoration: none;
+                                font-size: 14px;
+                                font-family: $poppins;
+                                color: white;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .privateIcon {
+                padding: 5px;
+                border: 1px solid white;
+                display: none;
+
+                i {
+                    font-size: 20px;
+                    color: white;
+                }
+            }
+        }
+
+        .bottom {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            padding: 15px 5px 15px 0;
+
+            .logo {
+                width: 10%;
+
+                img {
+                    width: 100%;
+                }
+            }
+
+            nav {
+                width: 30%;
+
+                ul {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    list-style: none;
+
+                    li {
+                        a {
+                            text-decoration: none;
+                            font-size: 14px;
+                            font-family: $poppins;
+                            color: black;
+                        }
+                    }
+                }
+            }
+
+            .icons {
+                width: 30%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                i {
+                    font-size: 16px;
+                    color: rgb(138, 134, 134);
+                }
+
+                .search {
+
+                    input {
+                        border: none;
+                        padding: 3px 5px 3px 0;
+                        font-family: $poppins;
+                    }
+
+                    i {
+                        font-size: 16px;
+                        color: rgb(170, 165, 165);
+                    }
+                }
+
+                .icon {
+                    width: 40%;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    button {
+                        padding: 10px 15px;
+                        background-color: rgb(44, 44, 133);
+                        border: 1px solid rgb(44, 44, 133);
+                        color: white;
+                        border-radius: 40px;
+                    }
+                }
+
+            }
+
+            .privateIcon {
+                padding: 5px;
+                border: 1px solid black;
+                display: none;
+
+                i {
+                    font-size: 20px;
+                    color: black;
+                }
+            }
+        }
+    }
+}
+
+#hero {
+    width: 100%;
+    height: 110vh;
+    background-image: url(/assets/images/imgi_28_h1_hero.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .container {
+        width: 80%;
+        display: flex;
+        justify-content: space-between;
+        margin: 0 auto;
+        align-items: center;
+
+        .left {
+            width: 70%;
+
+            img {
+                width: 100%;
+            }
+        }
+
+        .right {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            span {
+                color: rgb(37, 119, 253);
+                font-size: 40px;
+                font-family: $tail;
+            }
+
+            h1 {
+                color: rgb(31, 32, 34);
+                font-size: 100px;
+                line-height: 110px;
+            }
+
+            p {
+                color: rgb(49, 54, 57);
+                font-size: 20px;
+                line-height: 24px;
+            }
+
+            button {
+                width: 30%;
+                padding: 15px;
+                background-color: rgb(0, 177, 255);
+                color: white;
+                border: 1px solid rgb(0, 177, 255);
+                border-radius: 40px;
+            }
+        }
+    }
+}
+
+#heroCard {
+    width: 100%;
+
+    .top {
+        padding: 20px 0;
+        width: 30%;
+        margin: 0 auto;
+    }
+
+    .container {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+
+        .card {
+            width: 30%;
+            position: relative;
+
+            .img {
+                width: 100%;
+
+                img {
+                    width: 100%;
+                }
+            }
+
+            .yazi {
+                width: 60%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                position: absolute;
+                bottom: 60px;
+                right: 15px;
+
+                .color {
+                    color: rgb(31, 31, 31);
+                    font-size: 26px;
+                    font-weight: 700;
+                }
+
+                button {
+                    width: 60%;
+                    padding: 15px 0;
+                    background-color: rgb(255, 206, 37);
+                    border: 1px rgb(255, 206, 37);
+                    border-radius: 40px;
+                }
+
+                .help {
+                    color: rgb(0, 113, 254);
+                    font-family: $tail;
+                    font-weight: 600;
+                    font-size: 23px;
+                }
+            }
+
+
+        }
+    }
+}
+
+#cardss {
+    width: 100%;
+    margin: 32px 0;
+
+    .container {
+        width: 75%;
+        margin: 0 auto;
+
+        .top {
+            width: 50%;
+        }
+
+        .bottom {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+
+            .card {
+                width: 30%;
+
+                .img {
+                    margin: 0 auto;
+                    width: 80%;
+
+                    img {
+                        width: 100%;
+                    }
+                }
+
+                .yazi {
+                    width: 100%;
+                    text-align: center;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .icon {
+                        width: 100%;
+
+                        i {
+                            color: rgb(255, 206, 37);
+                        }
+                    }
+
+                    p {
+                        font-family: $poppins;
+                        font-size: 16px;
+                        font-weight: 500;
+                    }
+
+                    .price {
+                        width: 100%;
+
+                        span {
+                            font-family: $poppins;
+                            font-size: 16px;
+                            font-weight: 500;
+                        }
+
+                        .delete {
+                            color: rgb(255, 0, 60);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+footer{
+    width: 100%;
+    padding: 20px 0;
+    .container{
+        width: 50%;
+        margin: 0 auto;
+  
+    }
+}
+@media screen and (min-Width:300px) and (max-width:576px) {
+    header {
+        width: 100%;
+        height: auto;
+
+        .container {
+            width: 90%;
+            height: auto;
+
+            .top {
+                width: 100%;
+                height: auto;
+
+                .left {
+                    width: 40%;
+                }
+
+                .right {
+                    display: none;
+                }
+
+                .privateIcon {
+                    display: block;
+                }
+            }
+
+            .bottom {
+                width: 100%;
+                height: auto;
+
+                .logo {
+                    width: 20%;
+                }
+
+                nav {
+                    display: none;
+                }
+
+                .icons {
+                    display: none;
+                }
+
+                .privateIcon {
+                    display: block;
+                }
+            }
+        }
+    }
+
+    #hero {
+        width: 100%;
+        height: auto;
+
+        .container {
+            width: 90%;
+            flex-wrap: wrap;
+
+            .left {
+                width: 100%;
+            }
+
+            .right {
+
+                span {
+                    font-size: 20px;
+
+                }
+
+                h1 {
+                    font-size: 50px;
+                    line-height: 50px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+
+                button {
+                    width: 50%;
+                }
+            }
+        }
+    }
+
+    #heroCard {
+        width: 100%;
+        height: auto;
+
+        .top {
+            width: 100%;
+        }
+
+        .container {
+            width: 90%;
+            height: auto;
+            flex-wrap: wrap;
+
+            .card {
+                width: 100%;
+            }
+        }
+    }
+
+    #cardss {
+        width: 100%;
+        height: auto;
+
+        .container {
+            width: 90%;
+            height: auto;
+
+            .top {
+                width: 100%;
+            }
+
+            .bottom {
+                width: 100%;
+                height: auto;
+
+                .card {
+                    width: 100%;
+                }
+            }
+
+        }
+    }
+}
+
+
+@media screen and (min-Width:576px) and (max-width:768px) {
+    header {
+        width: 100%;
+        height: auto;
+
+        .container {
+            width: 90%;
+            height: auto;
+
+            .top {
+                width: 100%;
+                height: auto;
+
+                .left {
+                    width: 40%;
+                }
+
+                .right {
+                    display: none;
+                }
+
+                .privateIcon {
+                    display: block;
+                }
+            }
+
+            .bottom {
+                width: 100%;
+                height: auto;
+
+                .logo {
+                    width: 20%;
+                }
+
+                nav {
+                    display: none;
+                }
+
+                .icons {
+                    display: none;
+                }
+
+                .privateIcon {
+                    display: block;
+                }
+            }
+        }
+    }
+
+    #hero {
+        width: 100%;
+        height: auto;
+
+        .container {
+            width: 90%;
+            flex-wrap: wrap;
+
+            .left {
+                width: 100%;
+            }
+
+            .right {
+
+                span {
+                    font-size: 20px;
+
+                }
+
+                h1 {
+                    font-size: 50px;
+                    line-height: 50px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+
+                button {
+                    width: 50%;
+                }
+            }
+        }
+    }
+
+    #heroCard {
+        width: 100%;
+        height: auto;
+
+        .top {
+            width: 100%;
+        }
+
+        .container {
+            width: 90%;
+            height: auto;
+            flex-wrap: wrap;
+
+            .card {
+                width: 45%;
+            }
+        }
+    }
+
+    #cardss {
+        width: 100%;
+        height: auto;
+
+        .container {
+            width: 90%;
+            height: auto;
+
+            .top {
+                width: 100%;
+            }
+
+            .bottom {
+                width: 100%;
+                height: auto;
+
+                .card {
+                    width: 45%;
+                }
+            }
+
+        }
+    }
+}

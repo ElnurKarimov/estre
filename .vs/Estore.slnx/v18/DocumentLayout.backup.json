@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\morning\\Desktop\\Estore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\homevm\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\homevm\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\data\\estoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\data\\estoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\models\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\models\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|c:\\users\\morning\\desktop\\estore\\estore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{697BC9A4-9FE4-455A-8F2A-D9BFCFB19CF2}|Estore\\Estore.csproj|solutionrelative:estore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Estore\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\Product.cs",
+              "RelativeToolTip": "Estore\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:03:15.695Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\HomeVM\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Estore\\HomeVM\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\HomeVM\\HomeViewModel.cs",
+              "RelativeToolTip": "Estore\\HomeVM\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:36:50.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Estore\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\Category.cs",
+              "RelativeToolTip": "Estore\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:04:57.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EstoreDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Data\\EstoreDbContext.cs",
+              "RelativeDocumentMoniker": "Estore\\Data\\EstoreDbContext.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Data\\EstoreDbContext.cs",
+              "RelativeToolTip": "Estore\\Data\\EstoreDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:02:17.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Estore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Estore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:48:26.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Program.cs",
+              "RelativeDocumentMoniker": "Estore\\Program.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Program.cs",
+              "RelativeToolTip": "Estore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:47:58.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Basemodel.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\Basemodel.cs",
+              "RelativeDocumentMoniker": "Estore\\Models\\Basemodel.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\Basemodel.cs",
+              "RelativeToolTip": "Estore\\Models\\Basemodel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:04:18.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "Estore\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Models\\ProductImage.cs",
+              "RelativeToolTip": "Estore\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:04:47.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Estore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Estore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:49:34.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Estore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Estore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:49:26.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Estore\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\morning\\Desktop\\Estore\\Estore\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Estore\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T07:49:07.557Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
